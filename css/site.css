@@ -957,9 +957,11 @@ html:not(.loaded) .buddy, html:not(.loaded) .rain, html:not(.loaded) .flower, ht
 .track { display: inline-block; padding: 2px 9px; font-family: var(--pixel); font-size: 0.85rem; font-weight: 600; color: #fff; background: var(--text); border: var(--thin); }
 .track-intro { background: #2a78ad; border-color: #174663; }
 .track-shop { background: #b03a7c; border-color: #6b1a49; }
+.track-promo { background: #c8281e; border-color: #6e130d; }
 .note { background: var(--pop); border: var(--thin); border-radius: var(--r); padding: 16px; margin-top: 18px; }
 .note h3 { margin-bottom: 6px; }
 .note p:last-child { margin-bottom: 0; }
+.note ul { margin: 0; padding-left: 1.3em; display: grid; gap: 4px; }
 
 /* ---------- touch and hover feedback ----------
    Things grow a little, overshoot and settle. Real buttons and links also squash when pressed. */
