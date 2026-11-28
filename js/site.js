@@ -130,7 +130,8 @@
 
 /* Cursor trail and click stars, drawn on one see-through canvas above the page.
    Trail: small pastel squares that follow the mouse, shrink and fade in under half a second.
-   Click: a few little yellow pixel stars with orange outlines pop outwards and fade. Nothing runs while the mouse is still,
+   Click: little yellow pixel stars with orange outlines pop outwards and fade: 7 on buttons and links, 4 or 5 anywhere
+   else. Nothing runs while the mouse is still,
    and none of it runs for visitors who ask for reduced motion. */
 (function () {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -168,7 +169,8 @@
 
   addEventListener('click', function (e) {
     if (e.clientX === 0 && e.clientY === 0) return;      /* keyboard "clicks" have no position */
-    var now = performance.now(), n = 7, spin = Math.random() * Math.PI;
+    var onButton = e.target.closest && e.target.closest('a, button, [role="button"], summary, label, input, select');
+    var now = performance.now(), n = onButton ? 7 : 4 + Math.round(Math.random()), spin = Math.random() * Math.PI;
     for (var i = 0; i < n; i++) {
       var a = spin + i * 2 * Math.PI / n + (Math.random() - 0.5) * 0.5, sp = 90 + Math.random() * 80;
       stars.push({ x: e.clientX, y: e.clientY, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 40, t: now, h: Math.random() * 360, s: 2 + Math.round(Math.random()) });
