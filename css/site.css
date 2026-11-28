@@ -941,6 +941,7 @@ html:not(.loaded) .buddy, html:not(.loaded) .rain, html:not(.loaded) .flower, ht
 .chapter h2 { font-size: clamp(1.8rem, 6vw, 2.6rem); }
 .chapter h2::before { content: counter(chapter); display: inline-grid; place-items: center; width: 44px; height: 44px; margin-right: 12px; background: var(--text); color: #fff; border-radius: var(--r-s); font-size: 1.35rem; font-weight: 900; vertical-align: 4px; }
 .figures { display: grid; gap: 14px; margin-top: 18px; }
+.figures > .note { margin-top: 0; align-self: start; }
 .fig { margin: 0; }
 .fig figcaption { margin-top: 8px; }
 .why-cols { display: grid; gap: 8px 28px; margin-top: 14px; }
