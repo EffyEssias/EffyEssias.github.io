@@ -1259,3 +1259,12 @@ html::-webkit-scrollbar-thumb:hover { background: linear-gradient(90deg, #fcbae4
 
 /* Featured card: the buttons sit under the picture, so both columns end at about the same height. */
 .feat-col .actions { justify-content: center; margin-top: 18px; }
+
+/* Studios I worked with: the pink cards without the quote mark, two per row on wide screens. */
+.studio { padding-top: 22px; }
+.studio::before { content: none; }
+.studio h3 { font-size: 1.5rem; font-weight: 900; margin: 0 0 2px; }
+.studio .studio-role { font-size: 0.92rem; font-weight: 700; margin: 0 0 10px; opacity: 0.85; }
+.studio p { margin: 0 0 14px; font-size: 1.05rem; }
+.studio .chips { padding-right: 56px; }   /* room for the pixel sticker in the corner */
+@media (min-width: 760px) { .quotes.studios { grid-template-columns: repeat(2, 1fr); } }
