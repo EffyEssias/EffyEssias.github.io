@@ -928,8 +928,19 @@ html:not(.loaded) .buddy, html:not(.loaded) .rain, html:not(.loaded) .flower, ht
 .facts span { display: block; font-family: var(--pixel); font-size: 0.9rem; }
 .facts strong { font-weight: 700; }
 .chapters { counter-reset: chapter; }
-.chapter { counter-increment: chapter; padding-block: 36px; border-top: var(--line); }
-.chapter:first-child { border-top: 0; }
+/* every chapter is a full-width band in its own tone of blue, so the page is never bare white */
+.sec.sec-chapters { padding-block: 0; }
+.chapter { counter-increment: chapter; position: relative; isolation: isolate; padding-block: 46px 50px; }
+.chapter::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: var(--band, #dff1fe); border-top: 2px solid color-mix(in srgb, var(--edge) 30%, transparent); }
+.chapter:first-child::before { border-top: 0; }
+.chapter:nth-child(8n+1) { --band: #dff1fe; }   /* ice */
+.chapter:nth-child(8n+2) { --band: #c9e6fb; }   /* sky */
+.chapter:nth-child(8n+3) { --band: #d9e4fb; }   /* periwinkle mist */
+.chapter:nth-child(8n+4) { --band: #c3e3f4; }   /* lagoon */
+.chapter:nth-child(8n+5) { --band: #e0ebff; }   /* pale periwinkle */
+.chapter:nth-child(8n+6) { --band: #cddffa; }   /* cornflower mist */
+.chapter:nth-child(8n+7) { --band: #d9f1f8; }   /* aqua mist */
+.chapter:nth-child(8n)   { --band: #bcdcf7; }   /* deeper sky */
 .chapter h2 { font-size: clamp(1.8rem, 6vw, 2.6rem); }
 .chapter h2::before { content: counter(chapter); display: inline-grid; place-items: center; width: 44px; height: 44px; margin-right: 12px; background: var(--text); color: #fff; border-radius: var(--r-s); font-size: 1.35rem; font-weight: 900; vertical-align: 4px; }
 .figures { display: grid; gap: 14px; margin-top: 18px; }
