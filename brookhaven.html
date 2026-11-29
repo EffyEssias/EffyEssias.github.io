@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brookhaven UI redesign case study | Effy</title>
   <meta name="description" content="A mobile-first redesign concept for Brookhaven's avatar editor: audit, player flow, menu structure, wireframes, final UI and components.">
-  <link rel="stylesheet" href="css/site.css?v=20261129f">
+  <link rel="stylesheet" href="css/site.css?v=20261129g">
 </head>
 <body>
 
@@ -182,8 +182,8 @@
       <p class="kit-note">Sizes are design pixels for a shop 908 pixels tall. In the game, every size scales with the height of the screen.</p>
 
       <h3 class="sub">Buttons</h3>
-      <div class="kit-grid">
-        <figure class="kit-item kit-wide"><img src="images/brookhaven/kit/play.webp" width="435" height="169" alt="Red Play button" loading="lazy"><figcaption><b>Play.</b> Glossy red with a white rim. It grows and shrinks slowly so the eye finds it.</figcaption></figure>
+      <div class="kit-grid kit-buttons">
+        <figure class="kit-item"><img src="images/brookhaven/kit/play.webp" width="435" height="169" alt="Red Play button" loading="lazy"><figcaption><b>Play.</b> Glossy red with a white rim. It grows and shrinks slowly so the eye finds it.</figcaption></figure>
         <figure class="kit-item"><img src="images/brookhaven/kit/price.webp" width="196" height="78" alt="Green price button with the Robux icon and the number 336" loading="lazy"><figcaption><b>Price.</b> Always green, always with the Robux icon.</figcaption></figure>
         <figure class="kit-item"><img src="images/brookhaven/kit/owned.webp" width="196" height="78" alt="Grey button that says Owned" loading="lazy"><figcaption><b>Owned.</b> The same button in grey once the player has the pass.</figcaption></figure>
         <figure class="kit-item"><img src="images/brookhaven/kit/gift.webp" width="78" height="78" alt="Yellow gift button" loading="lazy"><figcaption><b>Gift.</b> Yellow, so it is never mistaken for the green price.</figcaption></figure>
@@ -192,7 +192,7 @@
       </div>
 
       <h3 class="sub">Tabs and labels</h3>
-      <div class="kit-grid">
+      <div class="kit-grid kit-labels">
         <figure class="kit-item"><img src="images/brookhaven/kit/tab.webp" width="294" height="100" alt="Light blue Passes tab with a crown icon" loading="lazy"><figcaption><b>Tab.</b> Soft blue at rest, with its own icon.</figcaption></figure>
         <figure class="kit-item"><img src="images/brookhaven/kit/tab_selected.webp" width="294" height="105" alt="Orange and red Featured tab with a star icon" loading="lazy"><figcaption><b>Selected tab.</b> Turns orange-red, like the title bar.</figcaption></figure>
         <figure class="kit-item"><img src="images/brookhaven/kit/ribbon.webp" width="256" height="55" alt="Red ribbon that says Most Popular" loading="lazy"><figcaption><b>Ribbon.</b> Dark red, for the offer that needs attention.</figcaption></figure>
@@ -201,7 +201,7 @@
 
       <h3 class="sub">HUD buttons</h3>
       <p>These three are built from frames in Roblox Studio, with no picture behind the icon: an outline, a darker frame underneath, a light rim and a gradient face. Each one takes a calm tint of its icon's colour.</p>
-      <div class="kit-grid">
+      <div class="kit-grid kit-hud">
         <figure class="kit-item"><img src="images/brookhaven/kit/hud_intro.webp" width="130" height="130" alt="Tan button with a wooden sign icon and the label Intro" loading="lazy"></figure>
         <figure class="kit-item"><img src="images/brookhaven/kit/hud_shop.webp" width="130" height="130" alt="Soft yellow button with a basket icon and the label Shop" loading="lazy"></figure>
         <figure class="kit-item"><img src="images/brookhaven/kit/hud_event.webp" width="130" height="130" alt="Soft red button with a toy brick icon and the label Event" loading="lazy"></figure>
@@ -219,16 +219,18 @@
             <li><b>Price.</b> Glossy green with the Robux icon, the brightest piece on the card.</li>
             <li><b>Gift.</b> Glossy yellow, with a red present.</li>
           </ol>
-          <p><b>Why it matters.</b> A shop card has one job: make the player want the pass enough to tap. Brookhaven's card is clean and clear. I wanted to see how much more inviting the same card could feel, in three ways:</p>
-          <ul>
-            <li><b>Colour.</b> The green price and the yellow gift are the brightest things on the card, so the eye goes to them first. They are the same on every card, so players learn once what buys and what gifts.</li>
-            <li><b>Detail.</b> Gloss, outlines and soft shadows make the buttons look like real objects you can press, and the framed picture stays the star of the card.</li>
-            <li><b>Feedback.</b> Buttons grow when the pointer is over them and squash when clicked. The card answers the player right away, so pressing feels good.</li>
-          </ul>
-          <p>My aim is a card players want to tap, for themselves or as a gift. In a live game I would check it by comparing how many players open the purchase prompt with the old card and with the new one.</p>
           <p>The three card sizes are Brookhaven's too: small, wide and full width. Only the phone arrangement is mine, as explained above: small cards two per row and wide cards one per row, so no picture is cropped.</p>
         </div>
       </div>
+
+      <h3 class="sub">Why the new look matters</h3>
+      <p>A shop card has one job: make the player want the pass enough to tap. Brookhaven's card is clean and clear. I wanted to see how much more inviting the same card could feel, in three ways:</p>
+      <div class="kit-why">
+        <div><h4>Colour</h4><p>The green price and the yellow gift are the brightest things on the card, so the eye goes to them first. They are the same on every card, so players learn once what buys and what gifts.</p></div>
+        <div><h4>Detail</h4><p>Gloss, outlines and soft shadows make the buttons look like real objects you can press, and the framed picture stays the star of the card.</p></div>
+        <div><h4>Feedback</h4><p>Buttons grow when the pointer is over them and squash when clicked. The card answers the player right away, so pressing feels good.</p></div>
+      </div>
+      <p>My aim is a card players want to tap, for themselves or as a gift. In a live game I would check it by comparing how many players open the purchase prompt with the old card and with the new one.</p>
 
       <div class="why-cols">
         <div><h3>States and motion</h3><ul>

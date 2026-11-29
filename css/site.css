@@ -1279,20 +1279,27 @@ html::-webkit-scrollbar-thumb:hover { background: linear-gradient(90deg, #fcbae4
 .kit-table th, .kit-table td { border: var(--thin); padding: 8px 12px; text-align: left; }
 .kit-table th { background: var(--text); color: #fff; }
 .kit-note { font-size: 0.9rem; opacity: 0.85; }
-.kit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-top: 12px; }
+.kit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 12px; }   /* every row is full: no empty cells */
+.kit-hud { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .kit-item { margin: 0; padding: 18px 12px 12px; border: var(--thin); background: linear-gradient(#eef6fc, #cfe3f2); display: grid; gap: 12px; justify-items: center; align-content: space-between; }
 .kit-item img { width: auto; max-width: 100%; height: auto; max-height: 130px; align-self: center; }
 .kit-item { grid-template-rows: 1fr auto; }
 .kit-item:not(:has(figcaption)) { grid-template-rows: 1fr; padding-bottom: 18px; }
 .kit-item figcaption { font-size: 0.92rem; text-align: center; }
-.kit-card { display: grid; gap: 18px; align-items: start; margin-top: 12px; }
-.kit-card ul { margin-block: 0 12px; }
+.kit-card { display: grid; gap: 18px 24px; align-items: center; margin-top: 12px; }
 .kit-card img { width: 100%; max-width: 431px; height: auto; justify-self: center; padding: 10px; border: var(--thin); background: linear-gradient(#eef6fc, #cfe3f2); }
-.kit-card ol { margin-top: 0; }
+.kit-card ol { margin-block: 0 12px; }
+.kit-card p:last-child { margin-bottom: 0; }
+.kit-why { display: grid; gap: 14px; margin-block: 12px 16px; }
+.kit-why > div { padding: 14px 16px; border: var(--thin); background: #fff; }
+.kit-why h4 { margin: 0 0 6px; font-size: 1.1rem; }
+.kit-why p { margin: 0; }
 @media (min-width: 760px) {
   .swatches { grid-template-columns: repeat(3, 1fr); }
-  .kit-wide { grid-column: span 2; }
-  .kit-card { grid-template-columns: auto 1fr; }
+  .kit-buttons { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kit-labels { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .kit-card { grid-template-columns: minmax(0, 40%) minmax(0, 1fr); }
+  .kit-why { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 /* "Play it on Roblox": red with white, the colours of Roblox's old red logo. */
