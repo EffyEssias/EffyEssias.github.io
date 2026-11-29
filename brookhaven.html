@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brookhaven UI redesign case study | Effy</title>
   <meta name="description" content="A mobile-first redesign concept for Brookhaven's avatar editor: audit, player flow, menu structure, wireframes, final UI and components.">
-  <link rel="stylesheet" href="css/site.css?v=20261129h">
+  <link rel="stylesheet" href="css/site.css?v=20261129i">
 </head>
 <body>
 
@@ -52,7 +52,7 @@
     <div class="actions" style="margin-top:22px;justify-content:center">
       <a class="btn btn-roblox" href="https://www.roblox.com/games/113398085716678/Unofficial-UI-UX-Study" target="_blank" rel="noopener">Play it on Roblox</a>
     </div>
-    <p class="fineprint" style="text-align:center;margin-inline:auto">A concept project. I am not affiliated with Voldex, Brookhaven or the LEGO Group, and I had no access to their data.</p>
+    <p class="fineprint" style="text-align:center;margin-inline:auto">A concept project. I am not affiliated with Voldex, Brookhaven or the LEGO Group, and I had no access to their data.<br>I made this case study only for the Voldex and Brookhaven team. If they decline it, I will remove it from my portfolio.</p>
   </div>
   </div>
 
@@ -182,29 +182,30 @@
       <p class="kit-note">Sizes are design pixels for a shop 908 pixels tall. In the game, every size scales with the height of the screen.</p>
 
       <h3 class="sub">Buttons</h3>
+      <p>Try them: every piece on this page reacts to hover and click the way it does in the game.</p>
       <div class="kit-grid kit-buttons">
-        <figure class="kit-item"><img src="images/brookhaven/kit/play.webp" width="435" height="169" alt="Red Play button" loading="lazy"><figcaption><b>Play.</b> Glossy red with a white rim. It grows and shrinks slowly so the eye finds it.</figcaption></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/price.webp" width="196" height="78" alt="Green price button with the Robux icon and the number 336" loading="lazy"><figcaption><b>Price.</b> Always green, always with the Robux icon.</figcaption></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/owned.webp" width="196" height="78" alt="Grey button that says Owned" loading="lazy"><figcaption><b>Owned.</b> The same button in grey once the player has the pass.</figcaption></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/gift.webp" width="78" height="78" alt="Yellow gift button" loading="lazy"><figcaption><b>Gift.</b> Yellow, so it is never mistaken for the green price.</figcaption></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/close.webp" width="98" height="98" alt="Round red close button" loading="lazy"><figcaption><b>Close.</b> Round and red, with a white cross.</figcaption></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/info.webp" width="52" height="58" alt="Round blue info button" loading="lazy"><figcaption><b>Info.</b> Round and blue, the only blue piece.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press kit-pulse" style="--hover:1.07" aria-label="Red Play button. Try it: it only reacts."><img src="images/brookhaven/kit/play.webp" width="435" height="169" alt="Red Play button" loading="lazy"></button><figcaption><b>Play.</b> Glossy red with a white rim. It grows and shrinks slowly so the eye finds it.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.06" aria-label="Green price button with the Robux icon and the number 336. Try it: it only reacts."><img src="images/brookhaven/kit/price.webp" width="196" height="78" alt="Green price button with the Robux icon and the number 336" loading="lazy"></button><figcaption><b>Price.</b> Always green, always with the Robux icon.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.06" aria-label="Grey button that says Owned. Try it: it only reacts."><img src="images/brookhaven/kit/owned.webp" width="196" height="78" alt="Grey button that says Owned" loading="lazy"></button><figcaption><b>Owned.</b> The same button in grey once the player has the pass.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.1;--tilt:8deg" aria-label="Yellow gift button. Try it: it only reacts."><img src="images/brookhaven/kit/gift.webp" width="78" height="78" alt="Yellow gift button" loading="lazy"></button><figcaption><b>Gift.</b> Yellow, so it is never mistaken for the green price.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.1;--tilt:8deg" aria-label="Round red close button. Try it: it only reacts."><img src="images/brookhaven/kit/close.webp" width="98" height="98" alt="Round red close button" loading="lazy"></button><figcaption><b>Close.</b> Round and red, with a white cross.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.12" aria-label="Round blue info button. Try it: it only reacts."><img src="images/brookhaven/kit/info.webp" width="52" height="58" alt="Round blue info button" loading="lazy"></button><figcaption><b>Info.</b> Round and blue, the only blue piece.</figcaption></figure>
       </div>
 
       <h3 class="sub">Tabs and labels</h3>
       <div class="kit-grid kit-labels">
-        <figure class="kit-item"><img src="images/brookhaven/kit/tab.webp" width="294" height="100" alt="Light blue Passes tab with a crown icon" loading="lazy"><figcaption><b>Tab.</b> Soft blue at rest, with its own icon.</figcaption></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/tab_selected.webp" width="294" height="105" alt="Orange and red Featured tab with a star icon" loading="lazy"><figcaption><b>Selected tab.</b> Turns orange-red, like the title bar.</figcaption></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/ribbon.webp" width="256" height="55" alt="Red ribbon that says Most Popular" loading="lazy"><figcaption><b>Ribbon.</b> Dark red, for the offer that needs attention.</figcaption></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/sign.webp" width="261" height="152" alt="Shop sign with a little house roof" loading="lazy"><figcaption><b>Sign.</b> A plate with a little house roof for the screen's name.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.05;--tilt:-2deg" aria-label="Light blue Passes tab with a crown icon. Try it: it only reacts."><img src="images/brookhaven/kit/tab.webp" width="294" height="100" alt="Light blue Passes tab with a crown icon" loading="lazy"></button><figcaption><b>Tab.</b> Soft blue at rest, with its own icon.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.05;--tilt:-2deg" aria-label="Orange and red Featured tab with a star icon. Try it: it only reacts."><img src="images/brookhaven/kit/tab_selected.webp" width="294" height="105" alt="Orange and red Featured tab with a star icon" loading="lazy"></button><figcaption><b>Selected tab.</b> Turns orange-red, like the title bar.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.06" aria-label="Red ribbon that says Most Popular. Try it: it only reacts."><img src="images/brookhaven/kit/ribbon.webp" width="256" height="55" alt="Red ribbon that says Most Popular" loading="lazy"></button><figcaption><b>Ribbon.</b> Dark red, for the offer that needs attention.</figcaption></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.06" aria-label="Shop sign with a little house roof. Try it: it only reacts."><img src="images/brookhaven/kit/sign.webp" width="261" height="152" alt="Shop sign with a little house roof" loading="lazy"></button><figcaption><b>Sign.</b> A plate with a little house roof for the screen's name.</figcaption></figure>
       </div>
 
       <h3 class="sub">HUD buttons</h3>
       <p>These three are built from frames in Roblox Studio, with no picture behind the icon: an outline, a darker frame underneath, a light rim and a gradient face. Each one takes a calm tint of its icon's colour.</p>
       <div class="kit-grid kit-hud">
-        <figure class="kit-item"><img src="images/brookhaven/kit/hud_intro.webp" width="130" height="130" alt="Tan button with a wooden sign icon and the label Intro" loading="lazy"></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/hud_shop.webp" width="130" height="130" alt="Soft yellow button with a basket icon and the label Shop" loading="lazy"></figure>
-        <figure class="kit-item"><img src="images/brookhaven/kit/hud_event.webp" width="130" height="130" alt="Soft red button with a toy brick icon and the label Event" loading="lazy"></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.08;--tilt:-5deg" aria-label="Tan button with a wooden sign icon and the label Intro. Try it: it only reacts."><img src="images/brookhaven/kit/hud_intro.webp" width="130" height="130" alt="Tan button with a wooden sign icon and the label Intro" loading="lazy"></button></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.08;--tilt:-5deg" aria-label="Soft yellow button with a basket icon and the label Shop. Try it: it only reacts."><img src="images/brookhaven/kit/hud_shop.webp" width="130" height="130" alt="Soft yellow button with a basket icon and the label Shop" loading="lazy"></button></figure>
+        <figure class="kit-item"><button type="button" class="kit-press" style="--hover:1.08;--tilt:-5deg" aria-label="Soft red button with a toy brick icon and the label Event. Try it: it only reacts."><img src="images/brookhaven/kit/hud_event.webp" width="130" height="130" alt="Soft red button with a toy brick icon and the label Event" loading="lazy"></button></figure>
       </div>
 
       <h3 class="sub">Card</h3>

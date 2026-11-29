@@ -1312,3 +1312,24 @@ html::-webkit-scrollbar-thumb:hover { background: linear-gradient(90deg, #fcbae4
 /* In the UI kit the text runs the full width, level with the boxes above and below it.
    (Everywhere else paragraphs stop at about 62 characters, which is easier to read in long text.) */
 #ui-kit p { max-width: none; }
+
+/* UI kit pieces react like in the game: grow on hover (0.12 s), squash on press (0.06 s),
+   spring back (0.3 s). Some also tilt, and Play breathes slowly while idle. They do nothing else. */
+.kit-press {
+  display: inline-grid; place-items: center; max-width: 100%; align-self: center; justify-self: center;
+  padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent;
+  transition: scale 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), rotate 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.kit-press img { display: block; }
+.kit-press:focus-visible { outline: 3px solid var(--text); outline-offset: 6px; }
+@media (hover: hover) {
+  .kit-press:hover { scale: var(--hover, 1.06); rotate: var(--tilt, 0deg); transition-duration: 0.12s; transition-timing-function: ease-out; }
+}
+.kit-press:active { scale: 0.92; rotate: 0deg; transition-duration: 0.06s; transition-timing-function: ease-out; }
+@keyframes kit-breathe { from { scale: 1; } to { scale: 1.045; } }
+.kit-pulse { animation: kit-breathe 0.9s ease-in-out infinite alternate; }
+.kit-pulse:hover, .kit-pulse:active { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .kit-press { transition: none; }
+  .kit-pulse { animation: none; }
+}
