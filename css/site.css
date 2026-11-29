@@ -449,20 +449,9 @@ html:not(.loaded) .buddy, html:not(.loaded) .rain, html:not(.loaded) .flower, ht
   box-shadow: 4px 4px 0 color-mix(in srgb, var(--edge) 60%, transparent);
 }
 .panel.paper > h3 { margin: 0 0 0 -54px; line-height: 21px; align-self: flex-start; }
-/* the page fills the whole column, and the spare lines hold pencil doodles */
+/* the page fills the whole column, and the spare lines hold a pixel art doodle */
 .about-main > .paper { flex: 1; display: flex; flex-direction: column; }
-.doodle { flex: 1 0 auto; width: 100%; max-width: 400px; height: auto; margin: 0 auto; rotate: -1.5deg; overflow: visible; }
-.doodle g { stroke: #7f8da6; stroke-width: 2; }
-.doodle .hl { stroke: #e58cc8; }
-/* each little effect gets its own pastel colour */
-.doodle .pad { stroke: #4a4658; }                                  /* the game controller: soft black */
-.doodle .pad-dpad { stroke: #7ab8f5; stroke-width: 2.2; }          /* blue d-pad */
-.doodle .pad-a { stroke: #f2788f; fill: #ffb3c1; }                 /* red button */
-.doodle .pad-b { stroke: #4fbf7f; fill: #a8e6bf; }                 /* green button */
-.doodle .star { stroke: #f0a03c; fill: #ffe68f; }                  /* yellow star, orange outline */
-.doodle .heart { stroke: #e9566a; fill: #ffc0c8; }                 /* red heart */
-.doodle .dots { fill: #7f8da6; }
-.doodle text { fill: #7f8da6; font-family: var(--font); font-style: italic; font-weight: 700; font-size: 15px; }
+.doodle { flex: 1 0 auto; width: 100%; max-width: 400px; height: auto; min-height: 0; margin: 0 auto; object-fit: contain; }
 .panel.paper p { line-height: 28px; margin: 0 0 28px; }          /* every line of text sits on a ruled line */
 .panel.paper p:last-child { margin-bottom: 0; }
 .panel.paper::after { /* washi tape holding the page */
