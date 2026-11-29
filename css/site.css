@@ -1308,3 +1308,7 @@ html::-webkit-scrollbar-thumb:hover { background: linear-gradient(90deg, #fcbae4
   box-shadow: var(--drop) var(--drop) 0 #8f1410, 0 0 0 3px #e2231a;
 }
 .btn-roblox:active { box-shadow: 0 0 0 #8f1410, 0 0 0 3px #e2231a; }
+
+/* In the UI kit the text runs the full width, level with the boxes above and below it.
+   (Everywhere else paragraphs stop at about 62 characters, which is easier to read in long text.) */
+#ui-kit p { max-width: none; }
