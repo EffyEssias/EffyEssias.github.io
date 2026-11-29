@@ -1241,3 +1241,21 @@ a, button, summary, .bubble, .zoom, .pile-item, .pix, .lightbox.can-zoom .lightb
   .pet-cat g { animation: none !important; }
   .pet-cat .cat-look { transform: none; }
 }
+
+
+/* Page scrollbar, in the site's own look: a chunky blue block with a dark outline on a pale
+   yellow track. The first rules are for Chrome, Edge and Safari; the second for Firefox. */
+html::-webkit-scrollbar { width: 16px; }
+html::-webkit-scrollbar-track { background: #fcf6ba; border-left: 3px solid #174663; }
+html::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #c9e9fd, #78c4f5);
+  border: 3px solid #174663; border-right-width: 0;
+  box-shadow: inset 0 3px 0 #ffffff, inset 0 -3px 0 #297aae;
+}
+html::-webkit-scrollbar-thumb:hover { background: linear-gradient(90deg, #fcbae4, #f48fcf); }
+@supports not selector(::-webkit-scrollbar) {
+  html { scrollbar-color: #297aae #fcf6ba; }
+}
+
+/* Featured card: the buttons sit under the picture, so both columns end at about the same height. */
+.feat-col .actions { justify-content: center; margin-top: 18px; }
