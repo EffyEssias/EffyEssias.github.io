@@ -476,3 +476,49 @@
     timer = setTimeout(function () { btn.classList.remove('petted'); }, 1300);
   });
 })();
+
+/* Contact me rocket: a click sends it flying off the right side of the screen,
+   then it comes back in from the left, as if it went all the way around, and lands.
+   The email opens when it lands. */
+(function () {
+  var rocket = document.querySelector('.rocket');
+  if (!rocket || !rocket.animate) return;
+  var calm = matchMedia('(prefers-reduced-motion: reduce)');
+  var flying = false;
+
+  rocket.addEventListener('click', function (e) {
+    if (flying) { e.preventDefault(); return; }
+    if (calm.matches || e.button > 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;   /* no motion wanted: just open the email */
+    e.preventDefault();
+    flying = true;
+    rocket.classList.add('flying');
+
+    var r = rocket.getBoundingClientRect(), wide = document.documentElement.clientWidth;
+    var out = wide - r.left + 120;                          /* far enough right to leave the screen, flame included */
+    var back = -(r.right + 120);                            /* and far enough left to start outside it */
+    var done = false, safety;
+    function land() {
+      if (done) return;
+      done = true; clearTimeout(safety);
+      flying = false;
+      rocket.classList.remove('flying');
+      location.href = rocket.href;
+    }
+    safety = setTimeout(land, 2600);                        /* whatever happens, the email still opens */
+
+    var away = rocket.animate([
+      { transform: 'translateX(0)', easing: 'ease-out' },
+      { transform: 'translateX(-24px)', offset: 0.2, easing: 'cubic-bezier(0.6, 0, 1, 0.5)' },   /* pulls back first, then shoots off */
+      { transform: 'translateX(' + out + 'px)' }
+    ], { duration: 640, fill: 'forwards' });
+    away.onfinish = function () {
+      var home = rocket.animate([
+        { transform: 'translateX(' + back + 'px)', easing: 'cubic-bezier(0.25, 0.55, 0.3, 1)' },  /* comes in fast, then brakes */
+        { transform: 'translateX(12px)', offset: 0.85, easing: 'ease-in-out' },                  /* slides a little past its spot, then settles */
+        { transform: 'translateX(0)' }
+      ], { duration: 880 });
+      away.cancel();
+      home.onfinish = land;
+    };
+  });
+})();

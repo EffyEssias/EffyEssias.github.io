@@ -843,6 +843,9 @@ html:not(.loaded) .buddy, html:not(.loaded) .rain, html:not(.loaded) .flower, ht
 .rocket:hover, .rocket:focus-visible { translate: 14px 0; scale: 1.05; }
 .rocket:hover .flame, .rocket:focus-visible .flame { scale: 1.7 1.15; }
 .rocket:active { translate: 34px 0; scale: 1.02; transition-duration: 0.08s; }
+/* after a click the rocket flies off the right side and comes back in from the left (see site.js) */
+.rocket.flying { pointer-events: none; }
+.rocket.flying .flame { scale: 2.3 1.25; }
 
 .contact { display: grid; gap: 0 28px; list-style: none; padding: 0; margin: 38px 0 28px; }
 .contact li { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-top: 1.5px solid rgba(255, 255, 255, 0.24); }
