@@ -150,6 +150,93 @@
       </div>
     </section>
 
+    <section class="chapter" id="ui-kit">
+      <h2>UI kit</h2>
+      <p>The welcome screen and the shop are made from a small set of pieces. This is the kit as it works in the Roblox build: each piece, its text style, and the rules it follows on every device.</p>
+
+      <h3 class="sub">Colours</h3>
+      <ul class="swatches">
+        <li class="swatch"><i style="background:#2B4258"></i><span><b>Ink</b> <code>#2B4258</code><br>Outlines and shadows of text on the light panels.</span></li>
+        <li class="swatch"><i style="background:linear-gradient(#DFECF4,#B7D2E6)"></i><span><b>Panel</b> <code>#DFECF4 to #B7D2E6</code><br>Tabs and panels at rest.</span></li>
+        <li class="swatch"><i style="background:linear-gradient(#FC7E41,#F23839)"></i><span><b>Selected</b> <code>#FC7E41 to #F23839</code><br>The open tab and the title bar.</span></li>
+        <li class="swatch"><i style="background:linear-gradient(#C0FB5D,#4DE157)"></i><span><b>Buy green</b> <code>#C0FB5D to #4DE157</code><br>Every price button, and nothing else.</span></li>
+        <li class="swatch"><i style="background:#F6D254"></i><span><b>Gift yellow</b> <code>#F6D254</code><br>The gift button.</span></li>
+        <li class="swatch"><i style="background:#F24C4B"></i><span><b>Close red</b> <code>#F24C4B</code><br>The close button.</span></li>
+      </ul>
+
+      <h3 class="sub">Text</h3>
+      <p>One typeface, Fredoka One, with a dark outline and a hard shadow so it reads on any picture. Every label is real text in Roblox Studio, not part of the button picture, so the game can translate it.</p>
+      <div class="kit-scroll">
+        <table class="kit-table">
+          <thead><tr><th>Style</th><th>Size</th><th>Outline</th><th>Shadow</th></tr></thead>
+          <tbody>
+            <tr><td>Screen title</td><td>64</td><td>3, dark red</td><td>2</td></tr>
+            <tr><td>Play</td><td>80</td><td>6, red gradient</td><td>none</td></tr>
+            <tr><td>Card title</td><td>48 on wide cards, 32 on small ones</td><td>3, ink</td><td>2</td></tr>
+            <tr><td>Price</td><td>48, white to green</td><td>3, dark green</td><td>2</td></tr>
+            <tr><td>Tab</td><td>32</td><td>3, ink or dark red</td><td>2</td></tr>
+            <tr><td>Ribbon</td><td>24</td><td>2.5, dark red</td><td>2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="kit-note">Sizes are design pixels for a shop 908 pixels tall. In the game, every size scales with the height of the screen.</p>
+
+      <h3 class="sub">Buttons</h3>
+      <div class="kit-grid">
+        <figure class="kit-item kit-wide"><img src="images/brookhaven/kit/play.webp" width="435" height="169" alt="Red Play button" loading="lazy"><figcaption><b>Play.</b> The biggest button on the welcome screen. It grows and shrinks slowly so the eye finds it.</figcaption></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/price.webp" width="196" height="78" alt="Green price button with the Robux icon and the number 336" loading="lazy"><figcaption><b>Price.</b> Always green, always with the Robux icon.</figcaption></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/owned.webp" width="196" height="78" alt="Grey button that says Owned" loading="lazy"><figcaption><b>Owned.</b> The same button in grey once the player has the pass.</figcaption></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/gift.webp" width="78" height="78" alt="Yellow gift button" loading="lazy"><figcaption><b>Gift.</b> Smaller and yellow, apart from the price.</figcaption></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/close.webp" width="98" height="98" alt="Round red close button" loading="lazy"><figcaption><b>Close.</b> In the top corner, away from the buy buttons.</figcaption></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/info.webp" width="52" height="58" alt="Round blue info button" loading="lazy"><figcaption><b>Info.</b> Opens the description on wide cards.</figcaption></figure>
+      </div>
+
+      <h3 class="sub">Tabs and labels</h3>
+      <div class="kit-grid">
+        <figure class="kit-item"><img src="images/brookhaven/kit/tab.webp" width="294" height="100" alt="Light blue Passes tab with a crown icon" loading="lazy"><figcaption><b>Tab.</b> One per section, always on the left.</figcaption></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/tab_selected.webp" width="294" height="105" alt="Orange and red Featured tab with a star icon" loading="lazy"><figcaption><b>Selected tab.</b> It follows the list as the player scrolls.</figcaption></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/ribbon.webp" width="256" height="55" alt="Red ribbon that says Most Popular" loading="lazy"><figcaption><b>Ribbon.</b> Sits on top of one card to point at an offer.</figcaption></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/sign.webp" width="261" height="152" alt="Shop sign with a little house roof" loading="lazy"><figcaption><b>Sign.</b> The name of the screen, above the tabs.</figcaption></figure>
+      </div>
+
+      <h3 class="sub">HUD buttons</h3>
+      <p>These three are built from frames in Roblox Studio, with no picture behind the icon: an outline, a darker frame underneath, a light rim and a gradient face. Each one takes a calm tint of its icon's colour.</p>
+      <div class="kit-grid">
+        <figure class="kit-item"><img src="images/brookhaven/kit/hud_intro.webp" width="130" height="130" alt="Tan button with a wooden sign icon and the label Intro" loading="lazy"></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/hud_shop.webp" width="130" height="130" alt="Soft yellow button with a basket icon and the label Shop" loading="lazy"></figure>
+        <figure class="kit-item"><img src="images/brookhaven/kit/hud_event.webp" width="130" height="130" alt="Soft red button with a toy brick icon and the label Event" loading="lazy"></figure>
+      </div>
+
+      <h3 class="sub">Card</h3>
+      <div class="kit-card">
+        <img src="images/brookhaven/kit/card.webp" width="431" height="369" alt="Shop card for Estates Unlocked with its five parts numbered" loading="lazy">
+        <div>
+          <ol>
+            <li><b>Badge.</b> Shows the kind of pass at a glance.</li>
+            <li><b>Title.</b> Starts right after the badge and gets smaller for long names.</li>
+            <li><b>Picture.</b> Fills the card, because the picture is what sells the pass.</li>
+            <li><b>Price.</b> The biggest button on the card.</li>
+            <li><b>Gift.</b> In the corner, small enough not to be tapped by mistake.</li>
+          </ol>
+          <p>The card comes in three sizes: small (three per row), wide (two per row) and full width. On phones, small cards sit two per row and wide cards one per row, so no picture is cropped.</p>
+        </div>
+      </div>
+
+      <div class="why-cols">
+        <div><h3>States and motion</h3><ul>
+          <li><b>Hover:</b> the button grows about 6% in 0.12 seconds. Gift and close also tilt a little.</li>
+          <li><b>Press:</b> it shrinks to 92% in 0.06 seconds, then springs back in 0.3 seconds.</li>
+          <li><b>Open and close:</b> a screen opens in 0.34 seconds with a small bounce and closes in 0.16 seconds.</li>
+          <li><b>Text:</b> a label always grows and shrinks together with its button.</li>
+        </ul></div>
+        <div><h3>Rules for every device</h3><ul>
+          <li><b>Touch:</b> tabs are never under 44 pixels tall, the close button never under 48, the HUD buttons never under 56.</li>
+          <li><b>Phone:</b> nothing sits under the notch or the home bar.</li>
+          <li><b>Console:</b> the UI stays inside the middle 90% of the TV, and every action has a gamepad button.</li>
+          <li><b>Every screen:</b> all sizes come from one unit, the height of the screen, so the proportions never change.</li>
+        </ul></div>
+      </div>
+    </section>
     <section class="chapter">
       <h2>Result</h2>
       <p>Three style studies on two screens and a remake of the LEGO® event pop-up, all on Brookhaven's own layouts, plus one fix for the shop on phones. The screens are playable on Roblox, with PC, phone, tablet and console layouts, and a switch to preview each device. Next, I would test them with young players on phones: do they find Play and the price buttons as fast as today, do they open more items when the pictures are back, and which style do they like best?</p>

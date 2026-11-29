@@ -1268,3 +1268,28 @@ html::-webkit-scrollbar-thumb:hover { background: linear-gradient(90deg, #fcbae4
 .studio p { margin: 0 0 14px; font-size: 1.05rem; }
 .studio .chips { padding-right: 56px; }   /* room for the pixel sticker in the corner */
 @media (min-width: 760px) { .quotes.studios { grid-template-columns: repeat(2, 1fr); } }
+
+/* ---------- case study: UI kit ---------- */
+.swatches { display: grid; gap: 12px; list-style: none; padding: 0; margin: 12px 0 0; }
+.swatch { display: flex; gap: 12px; align-items: center; }
+.swatch i { flex: none; width: 52px; height: 52px; border: var(--thin); }
+.swatch code { font-size: 0.85rem; opacity: 0.85; }
+.kit-scroll { overflow-x: auto; margin-top: 12px; }
+.kit-table { border-collapse: collapse; width: 100%; min-width: 460px; background: #fff; }
+.kit-table th, .kit-table td { border: var(--thin); padding: 8px 12px; text-align: left; }
+.kit-table th { background: var(--text); color: #fff; }
+.kit-note { font-size: 0.9rem; opacity: 0.85; }
+.kit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-top: 12px; }
+.kit-item { margin: 0; padding: 18px 12px 12px; border: var(--thin); background: linear-gradient(#eef6fc, #cfe3f2); display: grid; gap: 12px; justify-items: center; align-content: space-between; }
+.kit-item img { width: auto; max-width: 100%; height: auto; max-height: 130px; align-self: center; }
+.kit-item { grid-template-rows: 1fr auto; }
+.kit-item:not(:has(figcaption)) { grid-template-rows: 1fr; padding-bottom: 18px; }
+.kit-item figcaption { font-size: 0.92rem; text-align: center; }
+.kit-card { display: grid; gap: 18px; align-items: center; margin-top: 12px; }
+.kit-card img { width: 100%; max-width: 431px; height: auto; justify-self: center; padding: 10px; border: var(--thin); background: linear-gradient(#eef6fc, #cfe3f2); }
+.kit-card ol { margin-top: 0; }
+@media (min-width: 760px) {
+  .swatches { grid-template-columns: repeat(3, 1fr); }
+  .kit-wide { grid-column: span 2; }
+  .kit-card { grid-template-columns: auto 1fr; }
+}
