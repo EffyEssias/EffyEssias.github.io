@@ -930,9 +930,13 @@ html:not(.loaded) .buddy, html:not(.loaded) .rain, html:not(.loaded) .flower, ht
 .chapters { counter-reset: chapter; }
 /* every chapter is a full-width band in its own tone of blue, so the page is never bare white */
 .sec.sec-chapters { padding-block: 0; }
-.chapter { counter-increment: chapter; position: relative; isolation: isolate; padding-block: 46px 50px; }
-.chapter::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: var(--band, #dff1fe); border-top: 2px solid color-mix(in srgb, var(--edge) 30%, transparent); }
-.chapter:first-child::before { border-top: 0; }
+/* The band is painted with border-image, which may reach past the box on both sides without making the page scroll sideways.
+   Its first 2px are a slightly darker line, so the bands have a clean edge between them. */
+.chapter {
+  counter-increment: chapter; padding-block: 46px 50px; --band: #dff1fe;
+  border-image: linear-gradient(to bottom, color-mix(in srgb, var(--edge) 30%, var(--band)) 0 2px, var(--band) 2px) fill 0 / 0 / 0 100vw;
+}
+.chapter:first-child { border-image-source: linear-gradient(var(--band), var(--band)); }
 .chapter:nth-child(8n+1) { --band: #dff1fe; }   /* ice */
 .chapter:nth-child(8n+2) { --band: #c9e6fb; }   /* sky */
 .chapter:nth-child(8n+3) { --band: #d9e4fb; }   /* periwinkle mist */
