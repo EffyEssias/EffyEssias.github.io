@@ -1333,3 +1333,23 @@ html::-webkit-scrollbar-thumb:hover { background: linear-gradient(90deg, #fcbae4
   .kit-press { transition: none; }
   .kit-pulse { animation: none; }
 }
+
+/* Case study, Result: the text runs the full width and the buttons sit in the middle. */
+.chapter-result p { max-width: none; }
+.chapter-result .actions { justify-content: center; }
+
+/* About photo: the frame and its hard shadow are a pastel rainbow, in the colours of the EFFY!
+   logo, and the colours travel slowly around the frame. */
+@property --frame-turn { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
+.about .sticker-rainbow {
+  --frame: conic-gradient(from var(--frame-turn), #ff9fb4, #fcd26e, #b6ec7c, #8fd3fb, #d4b8ff, #ff9fb4);
+  padding: 0; border: 0; background: none; box-shadow: none;
+  animation: frame-turn 14s linear infinite;
+}
+.sticker-rainbow::before { content: ""; position: absolute; inset: 0; translate: 7px 7px; background: var(--frame); }
+.sticker-rainbow img {
+  position: relative; display: block; box-sizing: border-box; padding: 7px; border: 5px solid transparent;
+  background: linear-gradient(#fff, #fff) padding-box, var(--frame) border-box;
+}
+@keyframes frame-turn { to { --frame-turn: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .about .sticker-rainbow { animation: none; } }
